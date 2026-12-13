@@ -1,0 +1,13 @@
+body{
+    background-image: url(fundo2.webp);
+    background-size: cover;
+}
+marquee{
+    color: white;
+    font-family: orbitron;
+    font-size: 70px;
+        -webkit-text-stroke: 2px rgb(196, 25, 25);
+        position: absolute;
+        top:50%;
+        transform: translateY(-50%);
+}

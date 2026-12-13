@@ -1,0 +1,23 @@
+body{
+    background-image: url(fundo.webp);
+    background-size: cover;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-family: orbitron;
+    font-size: 70px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-family: orbitron;
+    font-size: 70px;
+    text-align: center;
+}
+.stark{
+    -webkit-text-stroke: 2px rgb(196, 25, 25);
+}
+.steve{
+    -webkit-text-stroke: 2px rgb(25, 25, 196);
+}
